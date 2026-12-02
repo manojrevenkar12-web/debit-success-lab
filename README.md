@@ -1,5 +1,7 @@
 # Debit success lab
 
+[![ci](https://github.com/manojrevenkar12-web/debit-success-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/manojrevenkar12-web/debit-success-lab/actions/workflows/ci.yml)
+
 Payment intelligence for Direct Debit, built the way a data science team would own it: three models that decide
 real money every day, compared against what most collection platforms do today, with the owner, objective and
 guardrails of each model written down and checked on every run.
