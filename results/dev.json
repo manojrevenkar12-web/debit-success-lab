@@ -1,0 +1,323 @@
+{
+ "split": "dev",
+ "seeds": [
+  1,
+  2
+ ],
+ "config_hash": "2094257356e576e0",
+ "payers": 60000,
+ "scored_months": 4,
+ "collections": {
+  "no_retries": {
+   "scheduled": 240000.0,
+   "collected_share": 0.9506749014363969,
+   "net_collected_eur": 14523529.7,
+   "net_per_10k_collections": 605147.0708333333,
+   "failures": 10762.0,
+   "first_attempt_failure_rate": 0.04484166666666667,
+   "recovered_share": 0.0,
+   "recovered_eur": 0.0,
+   "failed_eur": 753534.74,
+   "attempts_per_failure": 0.0,
+   "failed_attempts_per_failure": 0.0,
+   "cancellations_per_1k_failures": 0.0,
+   "attempt_cost_eur": 0.0,
+   "lost_value_eur": 0.0,
+   "net_value_eur": 0.0,
+   "net_value_per_1k_failures": 0.0
+  },
+  "fixed_retries": {
+   "scheduled": 239423.0,
+   "collected_share": 0.9852123730699534,
+   "net_collected_eur": 14801315.840000002,
+   "net_per_10k_collections": 618207.5224710281,
+   "failures": 10603.0,
+   "first_attempt_failure_rate": 0.04428562564014761,
+   "recovered_share": 0.6961288752960082,
+   "recovered_eur": 516139.27999999997,
+   "failed_eur": 741441.36,
+   "attempts_per_failure": 1.8536070952811983,
+   "failed_attempts_per_failure": 1.1759648132176546,
+   "cancellations_per_1k_failures": 42.44304661304004,
+   "attempt_cost_eur": 14962.8,
+   "lost_value_eur": 194390.22,
+   "net_value_eur": 306786.26,
+   "net_value_per_1k_failures": 28934.3488301553
+  },
+  "payday_rule": {
+   "scheduled": 239574.0,
+   "collected_share": 0.987795351434817,
+   "net_collected_eur": 14913032.55,
+   "net_per_10k_collections": 622481.509953737,
+   "failures": 10623.0,
+   "first_attempt_failure_rate": 0.04434121561230057,
+   "recovered_share": 0.7496232747168001,
+   "recovered_eur": 557164.28,
+   "failed_eur": 743288.67,
+   "attempts_per_failure": 1.6001644099743824,
+   "failed_attempts_per_failure": 0.8643829324985808,
+   "cancellations_per_1k_failures": 31.06054021665834,
+   "attempt_cost_eur": 11019.599999999999,
+   "lost_value_eur": 137515.91999999998,
+   "net_value_eur": 408628.76,
+   "net_value_per_1k_failures": 38470.757708514226
+  },
+  "retry_model": {
+   "scheduled": 239836.0,
+   "collected_share": 0.9905994697326953,
+   "net_collected_eur": 15062084.62,
+   "net_per_10k_collections": 628016.3496602956,
+   "failures": 10685.0,
+   "first_attempt_failure_rate": 0.044551285877355955,
+   "recovered_share": 0.8080030829678345,
+   "recovered_eur": 603965.2,
+   "failed_eur": 747490.34,
+   "attempts_per_failure": 1.1604048801608455,
+   "failed_attempts_per_failure": 0.3606789202532365,
+   "cancellations_per_1k_failures": 12.444794849894755,
+   "attempt_cost_eur": 4624.799999999999,
+   "lost_value_eur": 56111.34,
+   "net_value_eur": 543229.06,
+   "net_value_per_1k_failures": 50841.73266671978
+  },
+  "retry_model_smart_charge": {
+   "scheduled": 239836.0,
+   "collected_share": 0.99062092218815,
+   "net_collected_eur": 15061282.16,
+   "net_per_10k_collections": 627982.9456171414,
+   "failures": 8215.0,
+   "first_attempt_failure_rate": 0.03425264847888567,
+   "recovered_share": 0.7402207795033269,
+   "recovered_eur": 407996.83999999997,
+   "failed_eur": 551190.04,
+   "attempts_per_failure": 1.2055731110829653,
+   "failed_attempts_per_failure": 0.4666971921750338,
+   "cancellations_per_1k_failures": 16.159455815809036,
+   "attempt_cost_eur": 4600.799999999999,
+   "lost_value_eur": 56980.14,
+   "net_value_eur": 346415.8999999999,
+   "net_value_per_1k_failures": 42187.927368086865
+  },
+  "no_open_banking": {
+   "scheduled": 239756.0,
+   "collected_share": 0.9900821857926179,
+   "net_collected_eur": 15019766.089999998,
+   "net_per_10k_collections": 626460.7087649147,
+   "failures": 10649.0,
+   "first_attempt_failure_rate": 0.044415997778028724,
+   "recovered_share": 0.7969154429395031,
+   "recovered_eur": 593929.34,
+   "failed_eur": 745310.8899999999,
+   "attempts_per_failure": 1.3255395550226616,
+   "failed_attempts_per_failure": 0.5361574246064237,
+   "cancellations_per_1k_failures": 18.96677139084307,
+   "attempt_cost_eur": 6852.0,
+   "lost_value_eur": 82986.66,
+   "net_value_eur": 504090.67999999993,
+   "net_value_per_1k_failures": 47338.8957157291
+  },
+  "no_stop_rule": {
+   "scheduled": 239759.0,
+   "collected_share": 0.9908912076103631,
+   "net_collected_eur": 15031838.239999998,
+   "net_per_10k_collections": 626956.5326678029,
+   "failures": 10641.0,
+   "first_attempt_failure_rate": 0.04438207820363249,
+   "recovered_share": 0.813327345737864,
+   "recovered_eur": 605671.31,
+   "failed_eur": 744693.5499999999,
+   "attempts_per_failure": 1.3435355451964774,
+   "failed_attempts_per_failure": 0.5380592794753115,
+   "cancellations_per_1k_failures": 18.980915966623446,
+   "attempt_cost_eur": 6871.2,
+   "lost_value_eur": 83496.24000000002,
+   "net_value_eur": 515303.87,
+   "net_value_per_1k_failures": 48427.42610254555
+  },
+  "trained_on_fixed_retries": {
+   "scheduled": 239809.0,
+   "collected_share": 0.9896448189519311,
+   "net_collected_eur": 15043225.490000002,
+   "net_per_10k_collections": 627300.4753351223,
+   "failures": 10684.0,
+   "first_attempt_failure_rate": 0.0445521274153835,
+   "recovered_share": 0.7885610640829767,
+   "recovered_eur": 589487.0,
+   "failed_eur": 747522.3899999999,
+   "attempts_per_failure": 1.1838019793375716,
+   "failed_attempts_per_failure": 0.4018958664630467,
+   "cancellations_per_1k_failures": 13.662419288484141,
+   "attempt_cost_eur": 5152.799999999999,
+   "lost_value_eur": 58337.28,
+   "net_value_eur": 525996.9199999999,
+   "net_value_per_1k_failures": 49232.086965541355
+  }
+ },
+ "failure_model": {
+  "auc": 0.8280666786773672,
+  "auc_before_drift": 0.8267445776535798,
+  "auc_after_drift": 0.8322723450041828,
+  "calibration_error": 0.0022917994662656864,
+  "calibration_error_after_drift": 0.01513710479350078,
+  "predicted_failure_rate_after_drift": 0.04070948208034532,
+  "failure_rate_before_drift": 0.03730555555555555,
+  "failure_rate_after_drift": 0.05556666666666667,
+  "score_psi_after_drift": 0.07251895657505258
+ },
+ "training_rows": {
+  "first": 120000,
+  "retry": 9344
+ },
+ "fraud": {
+  "rules": {
+   "fraud_eur_lost_per_1k": 1751.1858014385652,
+   "good_payers_lost_per_1k": 45.16048135058394,
+   "fraud_caught_share": 0.34077380952380953,
+   "net_cost_per_1k_mandates": 13492.910952590391,
+   "stepped_up_share": 0.0,
+   "blocked_share": 0.04911316819262963
+  },
+  "model_at_0.5": {
+   "fraud_eur_lost_per_1k": 1933.7921720433878,
+   "good_payers_lost_per_1k": 0.4035857784477696,
+   "fraud_caught_share": 0.2342032967032967,
+   "net_cost_per_1k_mandates": 2038.7244744398076,
+   "stepped_up_share": 0.0,
+   "blocked_share": 0.003131880283473277
+  },
+  "model_cost_thresholds": {
+   "fraud_eur_lost_per_1k": 1611.0594410235844,
+   "good_payers_lost_per_1k": 0.3049618341153062,
+   "fraud_caught_share": 0.3623321123321124,
+   "net_cost_per_1k_mandates": 1690.349517893564,
+   "stepped_up_share": 0.008064217601931576,
+   "blocked_share": 0.0003533648061697463
+  },
+  "no_step_up": {
+   "fraud_eur_lost_per_1k": 1742.276145836881,
+   "good_payers_lost_per_1k": 1.115769391458012,
+   "fraud_caught_share": 0.30467796092796096,
+   "net_cost_per_1k_mandates": 2032.376187615964,
+   "stepped_up_share": 0.0,
+   "blocked_share": 0.0046575984541616
+  },
+  "trained_on_unripe_labels": {
+   "fraud_eur_lost_per_1k": 1610.4006802292806,
+   "good_payers_lost_per_1k": 0.4538067507257929,
+   "fraud_caught_share": 0.37809065934065933,
+   "net_cost_per_1k_mandates": 1728.3904354179867,
+   "stepped_up_share": 0.010049422490145926,
+   "blocked_share": 0.000303143833891723
+  },
+  "approve_all": {
+   "fraud_eur_lost_per_1k": 2494.838128542482,
+   "good_payers_lost_per_1k": 0.0,
+   "fraud_caught_share": 0.0,
+   "net_cost_per_1k_mandates": 2494.838128542482,
+   "stepped_up_share": 0.0,
+   "blocked_share": 0.0
+  }
+ },
+ "fraud_model": {
+  "auc": 0.8161282406351743,
+  "auc_unripe_labels": 0.8238759562508389,
+  "test_mandates": 19735,
+  "test_fraud": 229,
+  "thresholds": {
+   "step_up": 0.14715908176404707,
+   "block": 0.8577140150767616
+  }
+ },
+ "scorecard": [
+  {
+   "model": "failure_predictor",
+   "owner": "Payment success squad (DS lead + 2 DS)",
+   "purpose": "Predict which collections will fail; moves charge dates for high-risk payers on merchants who opt in",
+   "retrain": "monthly",
+   "status": "amber",
+   "objective": {
+    "name": "AUC",
+    "value": 0.8280666786773672,
+    "limit": 0.8,
+    "kind": "min",
+    "ok": true
+   },
+   "guardrails": [
+    {
+     "name": "calibration error",
+     "value": 0.0022917994662656864,
+     "limit": 0.03,
+     "kind": "max",
+     "ok": true
+    },
+    {
+     "name": "score drift (PSI) after the squeeze",
+     "value": 0.07251895657505258,
+     "limit": 0.2,
+     "kind": "max",
+     "ok": true
+    },
+    {
+     "name": "observed vs predicted failure rate after the squeeze",
+     "value": 0.2673758473843074,
+     "limit": 0.25,
+     "kind": "max",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "model": "retry_timing",
+   "owner": "Payment success squad (DS lead + 2 DS)",
+   "purpose": "Choose the retry day for a failed collection, or stop",
+   "retrain": "monthly",
+   "status": "green",
+   "objective": {
+    "name": "recovered share",
+    "value": 0.8080030829678345,
+    "limit": 0.55,
+    "kind": "min",
+    "ok": true
+   },
+   "guardrails": [
+    {
+     "name": "cancellations per 1k failures",
+     "value": 12.444794849894755,
+     "limit": 150,
+     "kind": "max",
+     "ok": true
+    },
+    {
+     "name": "attempts per failure",
+     "value": 1.1604048801608455,
+     "limit": 2.2,
+     "kind": "max",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "model": "payer_fraud",
+   "owner": "Protect squad (DS + ML engineer)",
+   "purpose": "Approve, step up or block a new mandate",
+   "retrain": "fortnightly, on labels older than the claim window",
+   "status": "green",
+   "objective": {
+    "name": "net cost vs approving everyone",
+    "value": 0.6775387543403824,
+    "limit": 0.75,
+    "kind": "max",
+    "ok": true
+   },
+   "guardrails": [
+    {
+     "name": "good payers lost per 1k",
+     "value": 0.3049618341153062,
+     "limit": 12,
+     "kind": "max",
+     "ok": true
+    }
+   ]
+  }
+ ]
+}

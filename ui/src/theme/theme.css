@@ -1,0 +1,52 @@
+/* Tokens. Series colours validated together for colour-vision deficiency: teal (retry model) and violet (fixed retries).
+   Everything else is grey, so the comparison that matters is the only coloured one. */
+:root {
+  --paper: #eef1f4;
+  --surface: #ffffff;
+  --ink: #17202b;
+  --ink-2: #4d5866;
+  --rule: #d3d9e0;
+  --rule-strong: #96a0ac;
+  --band: #e2e7ec;
+  --overdrawn: #f6e9ea;
+
+  --model: #008a7e;
+  --status-quo: #6d4fc2;
+  --other: #8b95a1;
+
+  --good: #2f7d32;
+  --warn: #b45309;
+  --bad: #b42318;
+
+  --display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --text: "Public Sans Variable", "Public Sans", system-ui, sans-serif;
+
+  --step--1: 0.84rem;
+  --step-0: 1rem;
+  --step-1: 1.18rem;
+  --step-2: 1.5rem;
+  --step-3: 2.1rem;
+  --step-4: clamp(2.4rem, 5vw, 3.9rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 4rem;
+
+  --radius: 4px;
+  --measure: 66ch;
+  --page: 1120px;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --dur-quick: 180ms;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--paper); color: var(--ink); font-family: var(--text); line-height: 1.55; }
+body { font-size: var(--step-0); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.04; letter-spacing: -0.01em; font-weight: 700; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+:focus-visible { outline: 3px solid var(--model); outline-offset: 2px; }

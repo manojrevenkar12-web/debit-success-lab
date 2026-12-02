@@ -1,0 +1,13 @@
+# Payer fraud at mandate setup: mules, stolen account details, first-party fraud. Labels arrive late, as
+# indemnity claims from account holders.
+mandates_per_seed: 60000
+fraud_share: 0.012
+label_delay_days: [20, 75]
+training_cutoff_day: 300          # labels seen by the time the model is trained; mandates after it are scored
+amount_months_before_claim: 2.5   # collections a fraudster gets through before the claim
+indemnity_fee_eur: 25
+good_payer_value_eur: 260         # merchant revenue lost when a good payer walks away
+step_up:                          # ask for an open-banking account check
+  catches_fraud: 0.90
+  good_payer_drop_off: 0.12
+rules: {name_match_below: 0.45, mandates_per_account_above: 2, email_age_days_below: 3}

@@ -1,0 +1,8 @@
+# Retrying failed collections (insufficient funds).
+max_attempts: 3                   # retries per failed collection, as the scheme rules allow
+window_days: 14
+failed_attempt_cost_eur: 1.20     # bank and processing cost of a failed attempt
+fixed_rule_days: [3, 6, 9]
+exploration_history: true         # history months spread retries over the window, so the model can learn every day
+min_success_probability: 0.12     # the model stops retrying when no day is likely to work
+cancel_value_months: 6           # a cancelled mandate loses about half a year of collections for the merchant

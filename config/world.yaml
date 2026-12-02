@@ -1,0 +1,18 @@
+# Payers paying merchants by Direct Debit. Each payer has a hidden truth: when they are paid, how much is left
+# by each day of the month, and how they react to failed collections. Assumptions, not GoCardless data.
+payers_per_seed: 30000
+months: 8
+history_months: 4                 # months 1-4 build history and training data; months 5-8 are scored
+paydays: {1: 0.18, 15: 0.12, 25: 0.22, 28: 0.18, 30: 0.15}   # day of month; the rest are paid every 14 days
+biweekly_share: 0.15
+income_eur: {median: 2400, sigma: 0.45}
+buffer: {alpha: 1.2, beta: 8.0}   # savings left at payday as a share of income
+spend_share: {low: 0.80, high: 1.10}   # share of income spent over the pay cycle
+shock_sd: 0.12                    # unexpected spending in a month, share of income
+big_shock: {monthly: 0.08, size: [0.4, 1.0]}   # a car repair or a deposit: money stays short until the next payday
+merchants: {gym: [0.22, 35], saas: [0.20, 49], utility: [0.24, 110], insurance: [0.18, 75], charity: [0.16, 15]}  # share, median amount
+collection_days: [1, 1, 5, 15, 20, 28]   # merchants pick a collection day; many pick the 1st
+account_closed_monthly: 0.002
+cancel_after_failure: 0.04        # chance a payer cancels the mandate after each failed attempt
+open_banking_share: 0.35          # consented to share balance and income timing
+drift: {from_month: 7, extra_shock_sd: 0.06}   # a cost-of-living squeeze late in the period

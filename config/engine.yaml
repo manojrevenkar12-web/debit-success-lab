@@ -1,0 +1,6 @@
+seeds:
+  dev: [1, 2]
+  heldout: [41, 42, 43]
+smart_charge:
+  risk_threshold: 0.25            # move the charge date when predicted failure is above this
+  max_shift_days: 5

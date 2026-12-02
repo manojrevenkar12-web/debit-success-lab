@@ -1,0 +1,20 @@
+# Who owns each model, what it must achieve, and what stops a release. The scorecard checks held-out results against it.
+models:
+  failure_predictor:
+    owner: Payment success squad (DS lead + 2 DS)
+    purpose: Predict which collections will fail; moves charge dates for high-risk payers on merchants who opt in
+    objective: {metric: auc, target: 0.80}
+    guardrails: {calibration_error_max: 0.03, psi_max: 0.20, failure_rate_gap_max: 0.25}   # gap: observed vs predicted, relative
+    retrain: monthly
+  retry_timing:
+    owner: Payment success squad (DS lead + 2 DS)
+    purpose: Choose the retry day for a failed collection, or stop
+    objective: {metric: recovered_share, target: 0.55}
+    guardrails: {cancellations_per_1k_failures_max: 150, attempts_per_failure_max: 2.2}
+    retrain: monthly
+  payer_fraud:
+    owner: Protect squad (DS + ML engineer)
+    purpose: Approve, step up or block a new mandate
+    objective: {metric: net_cost_vs_approve_all, target_max: 0.75}
+    guardrails: {good_payers_lost_per_1k_max: 12}
+    retrain: fortnightly, on labels older than the claim window

@@ -1,0 +1,15 @@
+.page { max-width: var(--page); margin: 0 auto; padding: var(--space-6) var(--space-5) var(--space-8); }
+.hero { display: grid; gap: var(--space-5); padding-top: var(--space-6); }
+.hero h1 { font-size: var(--step-4); max-width: 22ch; }
+.lede { font-size: var(--step-1); color: var(--ink-2); max-width: var(--measure); }
+.shift { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); border-top: 1px solid var(--rule-strong); padding-top: var(--space-4); }
+.shift dt { font-size: var(--step--1); color: var(--ink-2); }
+.shift dd { font-family: var(--display); font-size: var(--step-3); font-variant-numeric: tabular-nums; }
+.shift strong { color: var(--model); font-weight: 700; }
+.from { color: var(--status-quo); font-weight: 600; }
+.key { grid-column: 1 / -1; display: flex; align-items: center; gap: var(--space-2); font-size: var(--step--1); color: var(--ink-2); }
+.swatchQuo, .swatchModel { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 2px; }
+.swatchQuo { background: var(--status-quo); }
+.swatchModel { background: var(--model); margin-left: var(--space-4); }
+.footer { margin-top: var(--space-8); padding-top: var(--space-4); border-top: 1px solid var(--rule); color: var(--ink-2); font-size: var(--step--1); max-width: 80ch; }
+@media (max-width: 720px) { .shift { grid-template-columns: 1fr; } }
